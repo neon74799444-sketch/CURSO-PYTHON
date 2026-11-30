@@ -1,0 +1,16 @@
+Nombre: mangocio
+Nivel: 70
+Monedas: 700
+--------------------
+Nombre: peluche
+Nivel: 54
+Monedas: 300
+--------------------
+Nombre: irbiso
+Nivel: 50000
+Monedas: 400000000
+--------------------
+Nombre: zoe
+Nivel: 94
+Monedas: 465
+--------------------
