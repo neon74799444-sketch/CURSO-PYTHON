@@ -19,5 +19,6 @@ def sumar_numeros(*numero):
 r = sumar_numeros(5, 18, 26, 2)
 print(r)
 
-
+#########################
+print()
 
