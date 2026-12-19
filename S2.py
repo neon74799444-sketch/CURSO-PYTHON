@@ -50,7 +50,7 @@ def buscar_estudiante():
     nombre = input("Nombre a buscar: ")
 
     cursor.execute(
-        "SELECT * FROM estudiantes",
+        "SELECT * FROM estudiantes WHERE nombre = ?",
         (nombre)
     )
 
